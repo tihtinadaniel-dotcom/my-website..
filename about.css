@@ -1,0 +1,174 @@
+/* ===== General Page Setup ===== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #ffe2e2, #fff8e1); /* soft gradient */
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ===== Header ===== */
+header {
+    background: linear-gradient(90deg, #ff6f61, #ff9966);
+    color: white;
+    text-align: center;
+    padding: 25px 0;
+    font-size: 28px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== Navigation Bar ===== */
+nav {
+    background-color: #ffb6b9;
+    padding: 10px 0;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+nav a {
+    color: #fff;
+    background-color: #ff6f61;
+    text-decoration: none;
+    margin: 0 10px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #fff;
+    color: #ff6f61;
+    box-shadow: 0 4px 8px rgba(255, 111, 97, 0.4);
+}
+
+/* ===== About Section ===== */
+#about-section {
+    max-width: 950px;
+    margin: 60px auto;
+    background-color: #fff;
+    border-radius: 15px;
+    padding: 40px 30px;
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    animation: fadeIn 1.5s ease;
+}
+
+#about-section h2 {
+    font-size: 38px;
+    color: #ff6f61;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+    position: relative;
+}
+
+#about-section h2::after {
+    content: "";
+    width: 80px;
+    height: 4px;
+    background: #ff6f61;
+    display: block;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+#about-section p {
+    font-size: 18px;
+    color: #555;
+    margin: 20px 0;
+    text-align: justify;
+}
+
+#about-section span {
+    color: #ff6f61;
+    font-weight: 600;
+}
+
+/* ===== Info Cards (Optional Add-on) ===== */
+.about-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 30px;
+    gap: 20px;
+}
+
+.card {
+    background: linear-gradient(135deg, #fff8e1, #ffe2e2);
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    width: 260px;
+    padding: 25px 15px;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.card h3 {
+    color: #ff6f61;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #555;
+    font-size: 16px;
+}
+
+/* ===== Footer ===== */
+footer {
+    background: linear-gradient(90deg, #ff6f61, #ff9966);
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 50px;
+    font-size: 16px;
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.2);
+}
+
+footer a {
+    color: #ffd700;
+    margin: 0 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+footer a:hover {
+    color: white;
+}
+
+/* ===== Animation ===== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+    #about-section {
+        width: 90%;
+        padding: 20px;
+    }
+    #about-section h2 {
+        font-size: 30px;
+    }
+    #about-section p {
+        font-size: 16px;
+    }
+    .about-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+}
